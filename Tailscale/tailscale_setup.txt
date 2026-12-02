@@ -7,8 +7,9 @@ Tailscale Website → Network → Machines
 Tailscale Website → Network → DNS → Tailnet DNS name
 Enable MagicDNS & HTTPS Certificates
 
-# Issue Certificates
+# Issue Certificates (Modify [Machine_name], [Domain Name])
 Tailscale Website → Settings → Keys → Auth keys → Generate auth key...
+sudo tailscale cert [Machine_name].[Domain Name]
 
 ※ Since Tailscale domains are exclusive to a closed private network(VPN), it's impossible to obtain certificates using the standard Let's Encrypt(Certbot) HTTP validation method.
 
