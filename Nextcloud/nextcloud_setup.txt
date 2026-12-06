@@ -23,8 +23,8 @@ sudo mariadb-secure-installation
 # Log in to MariaDB as Root User & Enter the commands one by one
 sudo mysql -u root
 ---------------------------------------------------------------------------------------------------------------------------
-# Create New User & Grant Permission (Modify [ID])
-CREATE USER '[ID]'@'localhost' IDENTIFIED BY '1.....';
+# Create New User & Grant Permission (Modify [ID],[PW])
+CREATE USER '[ID]'@'localhost' IDENTIFIED BY '[PW]';
 
 # Create New Database
 CREATE DATABASE IF NOT EXISTS nextcloud CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
