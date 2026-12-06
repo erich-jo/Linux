@@ -23,5 +23,8 @@ printable = no
 sudo systemctl restart smbd
 sudo systemctl status smbd
 
+# Add ID & PW for access (Modify [ID])
+sudo smbpasswd -a [ID]
+
 # Add Network Location on Device Accessing Share Folder (Modify [IP Address])
 \\[IP Address]\share
