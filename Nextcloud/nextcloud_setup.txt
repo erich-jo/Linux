@@ -169,9 +169,9 @@ trusted_domains' =>
     1 => '[Tailscale IP Address]',
     2 => '[Domain Name]',
   ),
-...
-'overwriteprotocol' => 'https',
 'overwrite.cli.url' => 'https://[Domain Name]',
+'overwritehost' => '[Domain Name]',
+'overwriteprotocol' => 'https',
 ---------------------------------------------------------------------------------------------------------------------------
 
 # Setup HTTPS for domain owners using Certbot (Skip when using Tailscale)
